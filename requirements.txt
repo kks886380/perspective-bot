@@ -1,0 +1,8 @@
+numpy
+opencv-python-headless
+pillow
+torch
+transformers
+discord.py
+anthropic
+python-dotenv

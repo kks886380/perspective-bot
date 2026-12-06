@@ -1,0 +1,13 @@
+[2026-12-05 21:13:34] [INFO    ] discord.client: logging in using static token
+[2026-12-05 21:13:35] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: dbf246a0d8177b81548bd16e8f71aea8).
+已上線：透視分析#8195（Ctrl+C 可停止）
+Loading weights:   0%|          | 0/287 [00:00<?, ?it/s]Loading weights: 100%|██████████| 287/287 [00:00<00:00, 6328.48it/s]
+Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\kks886\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\kks886\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 遠端主機已強制關閉一個現存的連線。
+[2026-12-06 00:00:04] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dbf246a0d8177b81548bd16e8f71aea8.
